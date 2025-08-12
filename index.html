@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>IVOL - Prelanding</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+ 
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        
+        <img src="header-logo.png" alt="Regione Lombardia" class="logo-img" onerror="this.style.display='none'">
+        <div class="brand-text">
+          <div class="region">Regione Lombardia</div>
+          <div class="site-title">IVOLA - Io Viaggio Ovunque in Lombardia Agevolata</div>
+        </div>
+      </div>
+
+      <div class="actions">
+        <a href="#" class="access">Accedi</a>
+      </div>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="hero-inner">
+      <div class="hero-left">
+        <h1>Benvenuto!</h1>
+        <p class="lead">
+          Hai un'opportunità unica di vincere un abbonamento commemorativo.
+          La Regione Lombardia organizza un concorso.
+          Per aiutarci a migliorare i nostri servizi, ti invitiamo a completare un breve sondaggio di tre domande.
+        </p>
+
+        <div class="cta-row">
+          <button id="start-survey" class="btn">Partecipa al sondaggio</button>
+          <button id="more-info" class="btn ghost">Scopri di più</button>
+        </div>
+      </div>
+
+      <div class="hero-right">
+       
+        <img src="images/photo_2025-08-11_18-47-11.jpg" alt="Abbonamento" class="ticket" onerror="this.style.opacity=0.85;">
+      </div>
+    </div>
+   
+    <div class="hero-bg"></div>
+  </section>
+
+  <div class="alert-wrap">
+    <div class="alert">
+      <strong>Dal 1° aprile 2025</strong>, per gli appartenenti alle FF.OO. (Polizia di Stato, Arma dei Carabinieri, Vigili del Fuoco, Guardia di Finanza, Polizia Penitenziaria) e FF.AA. ... (testo di notifica esemplificativo).
+    </div>
+  </div>
+
+  <main class="container">
+    <div class="content-grid">
+      <section class="survey-card">
+        <h2>Breve sondaggio</h2>
+        <p class="muted">Rispondi a queste 3 domande per partecipare all'estrazione.</p>
+
+        <form id="survey-form" class="survey-form" novalidate>
+          <fieldset class="q">
+            <legend>Domanda 1</legend>
+            <p class="q-text">Con quale frequenza utilizzi i mezzi di trasporto pubblico?</p>
+            <label><input type="radio" name="q1" value="quotidiano"> Quotidianamente</label>
+            <label><input type="radio" name="q1" value="settimanale"> Più volte alla settimana</label>
+            <label><input type="radio" name="q1" value="mensile"> Qualche volta al mese</label>
+            <label><input type="radio" name="q1" value="mai"> Mai</label>
+          </fieldset>
+
+          <fieldset class="q">
+            <legend>Domanda 2</legend>
+            <p class="q-text">Sei soddisfatto dello stato del trasporto pubblico?</p>
+            <label><input type="radio" name="q2" value="si"> Sì</label>
+            <label><input type="radio" name="q2" value="no"> No</label>
+            <label><input type="radio" name="q2" value="nonso"> Non so / Indifferente</label>
+          </fieldset>
+
+          <fieldset class="q">
+            <legend>Domanda 3</legend>
+            <p class="q-text">Sei soddisfatto della frequenza delle corse?</p>
+            <label><input type="radio" name="q3" value="molto"> Molto soddisfatto</label>
+            <label><input type="radio" name="q3" value="abbastanza"> Abbastanza soddisfatto</label>
+            <label><input type="radio" name="q3" value="poco"> Poco soddisfatto</label>
+            <label><input type="radio" name="q3" value="perniente"> Per niente</label>
+          </fieldset>
+
+          <div class="form-actions">
+            <button id="submit-survey" type="submit" class="btn primary">Invia e ricevi l'abbonamento</button>
+          </div>
+        </form>
+      </section>
+
+      <aside class="offer-card">
+        <div class="offer-header">
+          <div class="tag">Edizione limitata</div>
+          <h3>Abbonamento valido 365 giorni</h3>
+        </div>
+
+        <p class="offer-desc">
+          Edizione limitata per incentivare la comunità a passare dall'auto al trasporto pubblico, a soli 2,35 euro.
+        </p>
+
+        <ul class="offer-list">
+          <li><strong>Descrizione:</strong> Questo abbonamento ti offre accesso illimitato a tutti i servizi di trasporto pubblico. L’abbonamento ti garantisce libertà di movimento e accesso alla rete di trasporti estesa.</li>
+          <li><strong>Vantaggi della tessera:</strong>
+            <ul>
+              <li>Viaggi illimitati</li>
+              <li>Attivazione automatica al primo utilizzo</li>
+              <li>Prezzo promozionale</li>
+            </ul>
+          </li>
+        </ul>
+
+        <div class="offer-buy">
+          <div class="price">€ 2,35</div>
+          <div class="valid">Validità: 365 giorni</div>
+          <a href="#" class="btn buy">Acquista ora</a>
+          <div class="muted small">La quantità di abbonamenti è limitata.</div>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    © Regione Lombardia — Progetto demo. Tutte le altre parole restano come nel sito originale.
+  </footer>
+
+  <div id="offer-modal" class="modal" aria-hidden="true">
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <button class="modal-close" id="modal-close" aria-label="Chiudi">×</button>
+      <h3 id="modal-title">Abbonamento valido 365 giorni</h3>
+      <p class="muted">Acquista oggi il tuo abbonamento e attiva l’opzione prepagata. L'abbonamento si attiva automaticamente al primo utilizzo.</p>
+      <div class="modal-actions">
+        <div class="price-large">€ 2,35</div>
+        <a href="#" class="btn primary">Acquista ora</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
